@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-01",
+  "generated": "2026-12-02",
   "sites": [
     {
       "name": "Jaw Surgery NJ",
       "sample": "https://jawsurgerynj.com/",
-      "pages": 268,
-      "avgMobile": 76,
+      "pages": 166,
+      "avgMobile": 66,
       "failCount": 0,
-      "noDataCount": 268,
+      "noDataCount": 166,
       "trend": [
         {
           "date": "2026-09-01",
@@ -20,22 +20,26 @@
         {
           "date": "2026-11-01",
           "score": 76
+        },
+        {
+          "date": "2026-12-02",
+          "score": 66
         }
       ],
       "pagesData": [
         {
           "url": "https://jawsurgerynj.com/",
           "mobile": {
-            "perf": 69,
-            "a11y": 87,
+            "perf": 70,
+            "a11y": 85,
             "bp": 100,
             "seo": 85,
             "perfSamples": [
-              69,
-              69,
-              69,
-              71,
-              71
+              67,
+              70,
+              70,
+              72,
+              72
             ]
           },
           "desktop": {}
@@ -43,37 +47,147 @@
         {
           "url": "https://jawsurgerynj.com/es/",
           "mobile": {
-            "perf": 88,
-            "a11y": 87,
+            "perf": 70,
+            "a11y": 85,
             "bp": 100,
             "seo": 100
           },
           "desktop": {}
         },
         {
-          "url": "https://jawsurgerynj.com/congenital/craniosynostosis/",
+          "url": "https://jawsurgerynj.com/dr-rayyan-alam/",
           "mobile": {
-            "perf": 77,
-            "a11y": 86,
+            "perf": 76,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/dr-rayyan-alam/",
+          "mobile": {
+            "perf": 69,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/dr-jessica-lee/",
+          "mobile": {
+            "perf": 76,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/dr-jessica-lee/",
+          "mobile": {
+            "perf": 66,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/dr-john-amato/",
+          "mobile": {
+            "perf": 73,
+            "a11y": 93,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/dr-john-amato/",
+          "mobile": {
+            "perf": 71,
+            "a11y": 93,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/dr-gregg-jacob/",
+          "mobile": {
+            "perf": 70,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/dr-gregg-jacob/",
+          "mobile": {
+            "perf": 67,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/patient-testimonials/",
+          "mobile": {
+            "perf": 67,
+            "a11y": 92,
+            "bp": 96,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/patient-testimonials/",
+          "mobile": {
+            "perf": 67,
+            "a11y": 89,
+            "bp": 96,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/maryland/",
+          "mobile": {
+            "perf": 71,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/maryland/",
+          "mobile": {
+            "perf": 60,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/developmental/",
+          "mobile": {
+            "perf": 68,
+            "a11y": 91,
             "bp": 100,
             "seo": 92
           },
           "desktop": {}
         },
         {
-          "url": "https://jawsurgerynj.com/es/congenital/craniosynostosis/",
+          "url": "https://jawsurgerynj.com/es/desarrollo/",
           "mobile": {
-            "perf": 78,
-            "a11y": 86,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/about-us/",
-          "mobile": {
-            "perf": 86,
+            "perf": 71,
             "a11y": 87,
             "bp": 100,
             "seo": 100
@@ -81,7 +195,57 @@
           "desktop": {}
         },
         {
-          "url": "https://jawsurgerynj.com/es/about-us/",
+          "url": "https://jawsurgerynj.com/congenital/",
+          "mobile": {
+            "perf": 70,
+            "a11y": 91,
+            "bp": 100,
+            "seo": 92
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/congenital/",
+          "mobile": {
+            "perf": 74,
+            "a11y": 87,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/syndromic/",
+          "mobile": {
+            "perf": 84,
+            "a11y": 91,
+            "bp": 100,
+            "seo": 92
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/syndromic/",
+          "mobile": {
+            "perf": 71,
+            "a11y": 87,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/cleft/",
+          "mobile": {
+            "perf": 77,
+            "a11y": 91,
+            "bp": 100,
+            "seo": 92
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/cleft/",
           "mobile": {
             "perf": 80,
             "a11y": 87,
@@ -91,10 +255,170 @@
           "desktop": {}
         },
         {
+          "url": "https://jawsurgerynj.com/tmj/",
+          "mobile": {
+            "perf": 75,
+            "a11y": 91,
+            "bp": 100,
+            "seo": 92
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/tmj/",
+          "mobile": {
+            "perf": 74,
+            "a11y": 87,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/new-york/",
+          "mobile": {
+            "perf": 61,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/new-york/",
+          "mobile": {
+            "perf": 69,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/syndromic/pfeiffer-syndrome/",
+          "mobile": {
+            "perf": 74,
+            "a11y": 85,
+            "bp": 100,
+            "seo": 92
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/syndromic/pfeiffer-syndrome/",
+          "mobile": {
+            "perf": 65,
+            "a11y": 85,
+            "bp": 96,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/cleft/velopharyngeal-insufficiency/",
+          "mobile": {
+            "perf": 69,
+            "a11y": 89,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/cleft/velopharyngeal-insufficiency/",
+          "mobile": {
+            "perf": 61,
+            "a11y": 89,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/about-us/",
+          "mobile": {
+            "perf": 74,
+            "a11y": 86,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/about-us/",
+          "mobile": {
+            "perf": 64,
+            "a11y": 86,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/book/",
+          "mobile": {
+            "perf": 71,
+            "a11y": 89,
+            "bp": 96,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/book/",
+          "mobile": {
+            "perf": 42,
+            "a11y": 89,
+            "bp": 96,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/genioplasty/",
+          "mobile": {
+            "perf": 48,
+            "a11y": 94,
+            "bp": 77,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/mentoplastia/",
+          "mobile": {
+            "perf": 54,
+            "a11y": 94,
+            "bp": 77,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/congenital/craniosynostosis/",
+          "mobile": {
+            "perf": 71,
+            "a11y": 85,
+            "bp": 100,
+            "seo": 92
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/congenital/craniosynostosis/",
+          "mobile": {
+            "perf": 74,
+            "a11y": 85,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
           "url": "https://jawsurgerynj.com/developmental/mandibular-retrognathia/",
           "mobile": {
-            "perf": 79,
-            "a11y": 88,
+            "perf": 61,
+            "a11y": 87,
             "bp": 77,
             "seo": 92
           },
@@ -103,8 +427,8 @@
         {
           "url": "https://jawsurgerynj.com/es/desarrollo/mandibular-retrognathia/",
           "mobile": {
-            "perf": 43,
-            "a11y": 88,
+            "perf": 58,
+            "a11y": 87,
             "bp": 77,
             "seo": 100
           },
@@ -113,7 +437,7 @@
         {
           "url": "https://jawsurgerynj.com/contact-us/",
           "mobile": {
-            "perf": 79,
+            "perf": 76,
             "a11y": 90,
             "bp": 77,
             "seo": 100
@@ -123,7 +447,7 @@
         {
           "url": "https://jawsurgerynj.com/es/contact-us/",
           "mobile": {
-            "perf": 86,
+            "perf": 69,
             "a11y": 90,
             "bp": 77,
             "seo": 100
@@ -133,8 +457,8 @@
         {
           "url": "https://jawsurgerynj.com/prognathism-transformation/",
           "mobile": {
-            "perf": 82,
-            "a11y": 93,
+            "perf": 70,
+            "a11y": 92,
             "bp": 100,
             "seo": 100
           },
@@ -143,8 +467,8 @@
         {
           "url": "https://jawsurgerynj.com/es/prognathism-transformation/",
           "mobile": {
-            "perf": 77,
-            "a11y": 89,
+            "perf": 71,
+            "a11y": 92,
             "bp": 100,
             "seo": 100
           },
@@ -153,8 +477,8 @@
         {
           "url": "https://jawsurgerynj.com/developmental/prognathism/",
           "mobile": {
-            "perf": 79,
-            "a11y": 88,
+            "perf": 57,
+            "a11y": 87,
             "bp": 77,
             "seo": 92
           },
@@ -163,8 +487,8 @@
         {
           "url": "https://jawsurgerynj.com/es/desarrollo/prognathism/",
           "mobile": {
-            "perf": 40,
-            "a11y": 88,
+            "perf": 58,
+            "a11y": 87,
             "bp": 77,
             "seo": 100
           },
@@ -173,8 +497,8 @@
         {
           "url": "https://jawsurgerynj.com/bsso/",
           "mobile": {
-            "perf": 35,
-            "a11y": 91,
+            "perf": 38,
+            "a11y": 90,
             "bp": 77,
             "seo": 100
           },
@@ -183,29 +507,9 @@
         {
           "url": "https://jawsurgerynj.com/es/bsso/",
           "mobile": {
-            "perf": 52,
-            "a11y": 91,
+            "perf": 48,
+            "a11y": 90,
             "bp": 77,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/patient-testimonials/",
-          "mobile": {
-            "perf": 83,
-            "a11y": 89,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/patient-testimonials/",
-          "mobile": {
-            "perf": 82,
-            "a11y": 86,
-            "bp": 100,
             "seo": 100
           },
           "desktop": {}
@@ -213,7 +517,7 @@
         {
           "url": "https://jawsurgerynj.com/before-after-gallery/",
           "mobile": {
-            "perf": 85,
+            "perf": 83,
             "a11y": 89,
             "bp": 100,
             "seo": 100
@@ -223,8 +527,8 @@
         {
           "url": "https://jawsurgerynj.com/es/before-after-gallery/",
           "mobile": {
-            "perf": 85,
-            "a11y": 86,
+            "perf": 76,
+            "a11y": 85,
             "bp": 100,
             "seo": 100
           },
@@ -233,8 +537,8 @@
         {
           "url": "https://jawsurgerynj.com/developmental/maxillary-transverse-deficiency/",
           "mobile": {
-            "perf": 91,
-            "a11y": 88,
+            "perf": 54,
+            "a11y": 87,
             "bp": 77,
             "seo": 92
           },
@@ -244,7 +548,7 @@
           "url": "https://jawsurgerynj.com/es/desarrollo/maxillary-transverse-deficiency/",
           "mobile": {
             "perf": 54,
-            "a11y": 88,
+            "a11y": 87,
             "bp": 77,
             "seo": 100
           },
@@ -254,7 +558,7 @@
           "url": "https://jawsurgerynj.com/developmental/anterior-open-bite/",
           "mobile": {
             "perf": 55,
-            "a11y": 88,
+            "a11y": 87,
             "bp": 73,
             "seo": 92
           },
@@ -263,8 +567,8 @@
         {
           "url": "https://jawsurgerynj.com/es/desarrollo/anterior-open-bite/",
           "mobile": {
-            "perf": 56,
-            "a11y": 88,
+            "perf": 55,
+            "a11y": 87,
             "bp": 73,
             "seo": 100
           },
@@ -273,8 +577,8 @@
         {
           "url": "https://jawsurgerynj.com/developmental/maxillomandibular-deficiency/",
           "mobile": {
-            "perf": 93,
-            "a11y": 88,
+            "perf": 62,
+            "a11y": 87,
             "bp": 73,
             "seo": 92
           },
@@ -283,8 +587,8 @@
         {
           "url": "https://jawsurgerynj.com/es/desarrollo/maxillomandibular-deficiency/",
           "mobile": {
-            "perf": 53,
-            "a11y": 88,
+            "perf": 56,
+            "a11y": 87,
             "bp": 73,
             "seo": 100
           },
@@ -293,8 +597,8 @@
         {
           "url": "https://jawsurgerynj.com/sleep-apnea/",
           "mobile": {
-            "perf": 95,
-            "a11y": 87,
+            "perf": 55,
+            "a11y": 86,
             "bp": 77,
             "seo": 92
           },
@@ -303,8 +607,8 @@
         {
           "url": "https://jawsurgerynj.com/es/sleep-apnea/",
           "mobile": {
-            "perf": 52,
-            "a11y": 87,
+            "perf": 65,
+            "a11y": 86,
             "bp": 77,
             "seo": 100
           },
@@ -313,8 +617,8 @@
         {
           "url": "https://jawsurgerynj.com/tmj/condylar-hyperplasia/",
           "mobile": {
-            "perf": 70,
-            "a11y": 87,
+            "perf": 60,
+            "a11y": 86,
             "bp": 77,
             "seo": 92
           },
@@ -323,8 +627,8 @@
         {
           "url": "https://jawsurgerynj.com/es/tmj/condylar-hyperplasia/",
           "mobile": {
-            "perf": 67,
-            "a11y": 87,
+            "perf": 59,
+            "a11y": 86,
             "bp": 77,
             "seo": 100
           },
@@ -333,8 +637,8 @@
         {
           "url": "https://jawsurgerynj.com/congenital/hemifacial-microsomia/",
           "mobile": {
-            "perf": 77,
-            "a11y": 86,
+            "perf": 70,
+            "a11y": 85,
             "bp": 100,
             "seo": 92
           },
@@ -343,8 +647,8 @@
         {
           "url": "https://jawsurgerynj.com/es/congenital/hemifacial-microsomia/",
           "mobile": {
-            "perf": 82,
-            "a11y": 86,
+            "perf": 69,
+            "a11y": 85,
             "bp": 100,
             "seo": 100
           },
@@ -353,8 +657,8 @@
         {
           "url": "https://jawsurgerynj.com/developmental/mandibular-asymmetry/",
           "mobile": {
-            "perf": 88,
-            "a11y": 88,
+            "perf": 61,
+            "a11y": 87,
             "bp": 77,
             "seo": 92
           },
@@ -363,8 +667,8 @@
         {
           "url": "https://jawsurgerynj.com/es/desarrollo/mandibular-asymmetry/",
           "mobile": {
-            "perf": 39,
-            "a11y": 88,
+            "perf": 53,
+            "a11y": 87,
             "bp": 77,
             "seo": 100
           },
@@ -373,7 +677,7 @@
         {
           "url": "https://jawsurgerynj.com/fronto-orbital-advancement/",
           "mobile": {
-            "perf": 79,
+            "perf": 75,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -383,8 +687,8 @@
         {
           "url": "https://jawsurgerynj.com/es/fronto-orbital-advancement/",
           "mobile": {
-            "perf": 83,
-            "a11y": 90,
+            "perf": 63,
+            "a11y": 93,
             "bp": 100,
             "seo": 100
           },
@@ -393,7 +697,7 @@
         {
           "url": "https://jawsurgerynj.com/le-fort-iii-osteotomy/",
           "mobile": {
-            "perf": 95,
+            "perf": 68,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -403,7 +707,7 @@
         {
           "url": "https://jawsurgerynj.com/es/le-fort-iii-osteotomy/",
           "mobile": {
-            "perf": 76,
+            "perf": 64,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -413,8 +717,8 @@
         {
           "url": "https://jawsurgerynj.com/cranial-vault-reshaping/",
           "mobile": {
-            "perf": 83,
-            "a11y": 89,
+            "perf": 70,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -423,8 +727,8 @@
         {
           "url": "https://jawsurgerynj.com/es/cranial-vault-reshaping/",
           "mobile": {
-            "perf": 72,
-            "a11y": 89,
+            "perf": 67,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -433,8 +737,8 @@
         {
           "url": "https://jawsurgerynj.com/microtia-repair/",
           "mobile": {
-            "perf": 83,
-            "a11y": 89,
+            "perf": 71,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -443,8 +747,8 @@
         {
           "url": "https://jawsurgerynj.com/es/microtia-repair/",
           "mobile": {
-            "perf": 88,
-            "a11y": 89,
+            "perf": 60,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -453,8 +757,8 @@
         {
           "url": "https://jawsurgerynj.com/alveolar-bone-graft/",
           "mobile": {
-            "perf": 87,
-            "a11y": 89,
+            "perf": 70,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -463,8 +767,8 @@
         {
           "url": "https://jawsurgerynj.com/es/alveolar-bone-graft/",
           "mobile": {
-            "perf": 92,
-            "a11y": 89,
+            "perf": 61,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -473,8 +777,8 @@
         {
           "url": "https://jawsurgerynj.com/bilateral-cleft-lip-repair/",
           "mobile": {
-            "perf": 95,
-            "a11y": 89,
+            "perf": 71,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -483,8 +787,8 @@
         {
           "url": "https://jawsurgerynj.com/es/bilateral-cleft-lip-repair/",
           "mobile": {
-            "perf": 76,
-            "a11y": 89,
+            "perf": 67,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -493,7 +797,7 @@
         {
           "url": "https://jawsurgerynj.com/unilateral-cleft-lip-repair/",
           "mobile": {
-            "perf": 84,
+            "perf": 69,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -503,7 +807,7 @@
         {
           "url": "https://jawsurgerynj.com/es/unilateral-cleft-lip-repair/",
           "mobile": {
-            "perf": 77,
+            "perf": 68,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -513,8 +817,8 @@
         {
           "url": "https://jawsurgerynj.com/maxillary-distraction/",
           "mobile": {
-            "perf": 94,
-            "a11y": 89,
+            "perf": 72,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -523,8 +827,8 @@
         {
           "url": "https://jawsurgerynj.com/es/maxillary-distraction/",
           "mobile": {
-            "perf": 75,
-            "a11y": 89,
+            "perf": 58,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -533,7 +837,7 @@
         {
           "url": "https://jawsurgerynj.com/pediatric-mandibular-distraction/",
           "mobile": {
-            "perf": 95,
+            "perf": 70,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -543,7 +847,7 @@
         {
           "url": "https://jawsurgerynj.com/es/pediatric-mandibular-distraction/",
           "mobile": {
-            "perf": 74,
+            "perf": 66,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -553,8 +857,8 @@
         {
           "url": "https://jawsurgerynj.com/tmj-joint-replacement/",
           "mobile": {
-            "perf": 34,
-            "a11y": 91,
+            "perf": 50,
+            "a11y": 90,
             "bp": 77,
             "seo": 100
           },
@@ -563,8 +867,8 @@
         {
           "url": "https://jawsurgerynj.com/es/tmj-joint-replacement/",
           "mobile": {
-            "perf": 38,
-            "a11y": 91,
+            "perf": 39,
+            "a11y": 90,
             "bp": 77,
             "seo": 100
           },
@@ -573,10 +877,10 @@
         {
           "url": "https://jawsurgerynj.com/video-library/",
           "mobile": {
-            "perf": 59,
-            "a11y": 93,
-            "bp": 73,
-            "seo": 100
+            "perf": null,
+            "a11y": null,
+            "bp": null,
+            "seo": null
           },
           "desktop": {}
         },
@@ -591,57 +895,7 @@
           "desktop": {}
         },
         {
-          "url": "https://jawsurgerynj.com/video-library-2/",
-          "mobile": {
-            "perf": null,
-            "a11y": null,
-            "bp": null,
-            "seo": null
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/video-library-2/",
-          "mobile": {
-            "perf": 59,
-            "a11y": 90,
-            "bp": 73,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
           "url": "https://jawsurgerynj.com/delaware/",
-          "mobile": {
-            "perf": 79,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/delaware/",
-          "mobile": {
-            "perf": 67,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/florida/",
-          "mobile": {
-            "perf": 81,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/florida/",
           "mobile": {
             "perf": 63,
             "a11y": 90,
@@ -651,9 +905,39 @@
           "desktop": {}
         },
         {
+          "url": "https://jawsurgerynj.com/es/delaware/",
+          "mobile": {
+            "perf": 60,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/florida/",
+          "mobile": {
+            "perf": 67,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://jawsurgerynj.com/es/florida/",
+          "mobile": {
+            "perf": 55,
+            "a11y": 90,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
           "url": "https://jawsurgerynj.com/faq/",
           "mobile": {
-            "perf": 88,
+            "perf": 78,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -663,7 +947,7 @@
         {
           "url": "https://jawsurgerynj.com/es/faq/",
           "mobile": {
-            "perf": 89,
+            "perf": 69,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -673,8 +957,8 @@
         {
           "url": "https://jawsurgerynj.com/developmental/maxillary-hypoplasia/",
           "mobile": {
-            "perf": 45,
-            "a11y": 88,
+            "perf": 55,
+            "a11y": 87,
             "bp": 77,
             "seo": 92
           },
@@ -683,8 +967,8 @@
         {
           "url": "https://jawsurgerynj.com/es/desarrollo/maxillary-hypoplasia/",
           "mobile": {
-            "perf": 42,
-            "a11y": 88,
+            "perf": 57,
+            "a11y": 87,
             "bp": 77,
             "seo": 100
           },
@@ -693,7 +977,7 @@
         {
           "url": "https://jawsurgerynj.com/cleft/unilateral-cleft-lip/",
           "mobile": {
-            "perf": 78,
+            "perf": 75,
             "a11y": 89,
             "bp": 100,
             "seo": 100
@@ -703,27 +987,7 @@
         {
           "url": "https://jawsurgerynj.com/es/cleft/unilateral-cleft-lip/",
           "mobile": {
-            "perf": 86,
-            "a11y": 89,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/cleft/velopharyngeal-insufficiency/",
-          "mobile": {
-            "perf": 78,
-            "a11y": 89,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/cleft/velopharyngeal-insufficiency/",
-          "mobile": {
-            "perf": 81,
+            "perf": 63,
             "a11y": 89,
             "bp": 100,
             "seo": 100
@@ -733,7 +997,7 @@
         {
           "url": "https://jawsurgerynj.com/cleft/alveolar-bone-cleft/",
           "mobile": {
-            "perf": 94,
+            "perf": 75,
             "a11y": 89,
             "bp": 100,
             "seo": 100
@@ -743,7 +1007,7 @@
         {
           "url": "https://jawsurgerynj.com/es/cleft/alveolar-bone-cleft/",
           "mobile": {
-            "perf": 77,
+            "perf": 67,
             "a11y": 89,
             "bp": 100,
             "seo": 100
@@ -753,7 +1017,7 @@
         {
           "url": "https://jawsurgerynj.com/cleft/cleft-palate/",
           "mobile": {
-            "perf": 80,
+            "perf": 75,
             "a11y": 89,
             "bp": 100,
             "seo": 100
@@ -763,7 +1027,7 @@
         {
           "url": "https://jawsurgerynj.com/es/cleft/cleft-palate/",
           "mobile": {
-            "perf": 78,
+            "perf": 64,
             "a11y": 89,
             "bp": 100,
             "seo": 100
@@ -773,7 +1037,7 @@
         {
           "url": "https://jawsurgerynj.com/cleft/bilateral-cleft-lip/",
           "mobile": {
-            "perf": 96,
+            "perf": 75,
             "a11y": 89,
             "bp": 100,
             "seo": 100
@@ -783,7 +1047,7 @@
         {
           "url": "https://jawsurgerynj.com/es/cleft/bilateral-cleft-lip/",
           "mobile": {
-            "perf": 76,
+            "perf": 68,
             "a11y": 89,
             "bp": 100,
             "seo": 100
@@ -793,8 +1057,8 @@
         {
           "url": "https://jawsurgerynj.com/syndromic/treacher-collins-syndrome/",
           "mobile": {
-            "perf": 82,
-            "a11y": 86,
+            "perf": 69,
+            "a11y": 85,
             "bp": 100,
             "seo": 92
           },
@@ -803,8 +1067,8 @@
         {
           "url": "https://jawsurgerynj.com/es/syndromic/treacher-collins-syndrome/",
           "mobile": {
-            "perf": 98,
-            "a11y": 86,
+            "perf": 68,
+            "a11y": 85,
             "bp": 100,
             "seo": 100
           },
@@ -813,8 +1077,8 @@
         {
           "url": "https://jawsurgerynj.com/syndromic/crouzon-syndrome/",
           "mobile": {
-            "perf": 78,
-            "a11y": 86,
+            "perf": 71,
+            "a11y": 85,
             "bp": 100,
             "seo": 92
           },
@@ -823,8 +1087,8 @@
         {
           "url": "https://jawsurgerynj.com/es/syndromic/crouzon-syndrome/",
           "mobile": {
-            "perf": 92,
-            "a11y": 86,
+            "perf": 63,
+            "a11y": 85,
             "bp": 100,
             "seo": 100
           },
@@ -833,8 +1097,8 @@
         {
           "url": "https://jawsurgerynj.com/syndromic/apert-syndrome/",
           "mobile": {
-            "perf": 75,
-            "a11y": 86,
+            "perf": 66,
+            "a11y": 85,
             "bp": 100,
             "seo": 92
           },
@@ -843,28 +1107,8 @@
         {
           "url": "https://jawsurgerynj.com/es/syndromic/apert-syndrome/",
           "mobile": {
-            "perf": 74,
-            "a11y": 86,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/syndromic/pfeiffer-syndrome/",
-          "mobile": {
-            "perf": 77,
-            "a11y": 86,
-            "bp": 100,
-            "seo": 92
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/syndromic/pfeiffer-syndrome/",
-          "mobile": {
-            "perf": 92,
-            "a11y": 86,
+            "perf": 66,
+            "a11y": 85,
             "bp": 100,
             "seo": 100
           },
@@ -873,8 +1117,8 @@
         {
           "url": "https://jawsurgerynj.com/congenital/pierre-robin-sequence/",
           "mobile": {
-            "perf": 83,
-            "a11y": 84,
+            "perf": 69,
+            "a11y": 83,
             "bp": 100,
             "seo": 92
           },
@@ -883,8 +1127,8 @@
         {
           "url": "https://jawsurgerynj.com/es/congenital/pierre-robin-sequence/",
           "mobile": {
-            "perf": 67,
-            "a11y": 81,
+            "perf": 66,
+            "a11y": 83,
             "bp": 100,
             "seo": 100
           },
@@ -893,8 +1137,8 @@
         {
           "url": "https://jawsurgerynj.com/developmental/vertical-maxillary-excess/",
           "mobile": {
-            "perf": 84,
-            "a11y": 88,
+            "perf": 62,
+            "a11y": 87,
             "bp": 77,
             "seo": 92
           },
@@ -903,8 +1147,8 @@
         {
           "url": "https://jawsurgerynj.com/es/desarrollo/vertical-maxillary-excess/",
           "mobile": {
-            "perf": 38,
-            "a11y": 88,
+            "perf": 52,
+            "a11y": 87,
             "bp": 77,
             "seo": 100
           },
@@ -913,7 +1157,7 @@
         {
           "url": "https://jawsurgerynj.com/washington-dc/",
           "mobile": {
-            "perf": 79,
+            "perf": 66,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -923,7 +1167,7 @@
         {
           "url": "https://jawsurgerynj.com/es/washington-dc/",
           "mobile": {
-            "perf": 76,
+            "perf": 68,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -933,7 +1177,7 @@
         {
           "url": "https://jawsurgerynj.com/virginia/",
           "mobile": {
-            "perf": 81,
+            "perf": 61,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -943,7 +1187,7 @@
         {
           "url": "https://jawsurgerynj.com/es/virginia/",
           "mobile": {
-            "perf": 74,
+            "perf": 69,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -953,7 +1197,7 @@
         {
           "url": "https://jawsurgerynj.com/south-carolina/",
           "mobile": {
-            "perf": 66,
+            "perf": 68,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -963,7 +1207,7 @@
         {
           "url": "https://jawsurgerynj.com/es/south-carolina/",
           "mobile": {
-            "perf": 66,
+            "perf": 71,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -973,7 +1217,7 @@
         {
           "url": "https://jawsurgerynj.com/rhode-island/",
           "mobile": {
-            "perf": 82,
+            "perf": 70,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -983,7 +1227,7 @@
         {
           "url": "https://jawsurgerynj.com/es/rhode-island/",
           "mobile": {
-            "perf": 80,
+            "perf": 62,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -993,7 +1237,7 @@
         {
           "url": "https://jawsurgerynj.com/pennsylvania/",
           "mobile": {
-            "perf": 65,
+            "perf": 67,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -1011,29 +1255,9 @@
           "desktop": {}
         },
         {
-          "url": "https://jawsurgerynj.com/new-york/",
-          "mobile": {
-            "perf": 80,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/new-york/",
-          "mobile": {
-            "perf": 61,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
           "url": "https://jawsurgerynj.com/north-carolina/",
           "mobile": {
-            "perf": 66,
+            "perf": 61,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -1043,7 +1267,7 @@
         {
           "url": "https://jawsurgerynj.com/es/north-carolina/",
           "mobile": {
-            "perf": 62,
+            "perf": 71,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -1053,7 +1277,7 @@
         {
           "url": "https://jawsurgerynj.com/new-jersey/",
           "mobile": {
-            "perf": 75,
+            "perf": 72,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -1063,7 +1287,7 @@
         {
           "url": "https://jawsurgerynj.com/es/new-jersey/",
           "mobile": {
-            "perf": 61,
+            "perf": 57,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -1073,7 +1297,7 @@
         {
           "url": "https://jawsurgerynj.com/massachusetts/",
           "mobile": {
-            "perf": 76,
+            "perf": 62,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -1091,29 +1315,9 @@
           "desktop": {}
         },
         {
-          "url": "https://jawsurgerynj.com/maryland/",
-          "mobile": {
-            "perf": 75,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/maryland/",
-          "mobile": {
-            "perf": 48,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
           "url": "https://jawsurgerynj.com/connecticut/",
           "mobile": {
-            "perf": 79,
+            "perf": 66,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -1123,67 +1327,7 @@
         {
           "url": "https://jawsurgerynj.com/es/connecticut/",
           "mobile": {
-            "perf": 81,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/dr-jessica-lee/",
-          "mobile": {
-            "perf": 86,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/dr-jessica-lee/",
-          "mobile": {
-            "perf": 80,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/dr-gregg-jacob/",
-          "mobile": {
-            "perf": 78,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/dr-gregg-jacob/",
-          "mobile": {
-            "perf": 84,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/dr-john-amato/",
-          "mobile": {
-            "perf": 88,
-            "a11y": 93,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/dr-john-amato/",
-          "mobile": {
-            "perf": 86,
+            "perf": 69,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -1193,7 +1337,7 @@
         {
           "url": "https://jawsurgerynj.com/no-chew-soft-chew/",
           "mobile": {
-            "perf": 85,
+            "perf": 76,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -1203,8 +1347,8 @@
         {
           "url": "https://jawsurgerynj.com/es/no-chew-soft-chew/",
           "mobile": {
-            "perf": 86,
-            "a11y": 90,
+            "perf": 70,
+            "a11y": 93,
             "bp": 100,
             "seo": 100
           },
@@ -1213,7 +1357,7 @@
         {
           "url": "https://jawsurgerynj.com/full-liquid-diet/",
           "mobile": {
-            "perf": 88,
+            "perf": 73,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -1223,8 +1367,8 @@
         {
           "url": "https://jawsurgerynj.com/es/full-liquid-diet/",
           "mobile": {
-            "perf": 79,
-            "a11y": 90,
+            "perf": 75,
+            "a11y": 93,
             "bp": 100,
             "seo": 100
           },
@@ -1233,7 +1377,7 @@
         {
           "url": "https://jawsurgerynj.com/clear-liquid-diet/",
           "mobile": {
-            "perf": 95,
+            "perf": 74,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -1243,7 +1387,7 @@
         {
           "url": "https://jawsurgerynj.com/es/clear-liquid-diet/",
           "mobile": {
-            "perf": 81,
+            "perf": 75,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -1253,7 +1397,7 @@
         {
           "url": "https://jawsurgerynj.com/post-operative-instructions/",
           "mobile": {
-            "perf": 84,
+            "perf": 78,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -1263,7 +1407,7 @@
         {
           "url": "https://jawsurgerynj.com/es/post-operative-instructions/",
           "mobile": {
-            "perf": 79,
+            "perf": 72,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -1273,7 +1417,7 @@
         {
           "url": "https://jawsurgerynj.com/anterior-open-bite-transformation/",
           "mobile": {
-            "perf": 85,
+            "perf": 73,
             "a11y": 91,
             "bp": 100,
             "seo": 100
@@ -1283,8 +1427,8 @@
         {
           "url": "https://jawsurgerynj.com/es/anterior-open-bite-transformation/",
           "mobile": {
-            "perf": 74,
-            "a11y": 88,
+            "perf": 63,
+            "a11y": 87,
             "bp": 100,
             "seo": 100
           },
@@ -1293,8 +1437,8 @@
         {
           "url": "https://jawsurgerynj.com/maxillary-hypoplasia-transformation/",
           "mobile": {
-            "perf": 84,
-            "a11y": 93,
+            "perf": 72,
+            "a11y": 92,
             "bp": 100,
             "seo": 100
           },
@@ -1303,7 +1447,7 @@
         {
           "url": "https://jawsurgerynj.com/es/maxillary-hypoplasia-transformation/",
           "mobile": {
-            "perf": 86,
+            "perf": 71,
             "a11y": 89,
             "bp": 100,
             "seo": 100
@@ -1313,8 +1457,8 @@
         {
           "url": "https://jawsurgerynj.com/vpi-correction/",
           "mobile": {
-            "perf": 96,
-            "a11y": 89,
+            "perf": 69,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -1323,8 +1467,8 @@
         {
           "url": "https://jawsurgerynj.com/es/vpi-correction/",
           "mobile": {
-            "perf": 78,
-            "a11y": 89,
+            "perf": 62,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -1333,8 +1477,8 @@
         {
           "url": "https://jawsurgerynj.com/cleft-palate-repair/",
           "mobile": {
-            "perf": 81,
-            "a11y": 89,
+            "perf": 72,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -1343,8 +1487,8 @@
         {
           "url": "https://jawsurgerynj.com/es/cleft-palate-repair/",
           "mobile": {
-            "perf": 88,
-            "a11y": 89,
+            "perf": 66,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -1353,7 +1497,7 @@
         {
           "url": "https://jawsurgerynj.com/monobloc-advancement/",
           "mobile": {
-            "perf": 95,
+            "perf": 75,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -1363,8 +1507,8 @@
         {
           "url": "https://jawsurgerynj.com/es/monobloc-advancement/",
           "mobile": {
-            "perf": 78,
-            "a11y": 90,
+            "perf": 73,
+            "a11y": 93,
             "bp": 100,
             "seo": 100
           },
@@ -1373,7 +1517,7 @@
         {
           "url": "https://jawsurgerynj.com/cleft-le-fort-i-osteotomy/",
           "mobile": {
-            "perf": 80,
+            "perf": 72,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -1383,7 +1527,7 @@
         {
           "url": "https://jawsurgerynj.com/es/cleft-le-fort-i-osteotomy/",
           "mobile": {
-            "perf": 98,
+            "perf": 67,
             "a11y": 90,
             "bp": 100,
             "seo": 100
@@ -1393,8 +1537,8 @@
         {
           "url": "https://jawsurgerynj.com/facial-asymmetry-correction/",
           "mobile": {
-            "perf": 41,
-            "a11y": 91,
+            "perf": 49,
+            "a11y": 90,
             "bp": 77,
             "seo": 100
           },
@@ -1403,8 +1547,8 @@
         {
           "url": "https://jawsurgerynj.com/es/facial-asymmetry-correction/",
           "mobile": {
-            "perf": 37,
-            "a11y": 91,
+            "perf": 55,
+            "a11y": 90,
             "bp": 77,
             "seo": 100
           },
@@ -1413,7 +1557,7 @@
         {
           "url": "https://jawsurgerynj.com/monobloc-facial-bipartition/",
           "mobile": {
-            "perf": 96,
+            "perf": 72,
             "a11y": 93,
             "bp": 100,
             "seo": 100
@@ -1423,238 +1567,118 @@
         {
           "url": "https://jawsurgerynj.com/es/monobloc-facial-bipartition/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 60,
+            "a11y": 93,
+            "bp": 100,
+            "seo": 100
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/double-jaw/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 57,
+            "a11y": 90,
+            "bp": 77,
+            "seo": 100
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/es/double-jaw/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 56,
+            "a11y": 90,
+            "bp": 77,
+            "seo": 100
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/le-fort-i-osteotomy/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 56,
+            "a11y": 90,
+            "bp": 77,
+            "seo": 100
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/es/le-fort-i-osteotomy/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/genioplasty/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/mentoplastia/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 56,
+            "a11y": 90,
+            "bp": 77,
+            "seo": 100
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/tmj/condylar-resorption/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 50,
+            "a11y": 86,
+            "bp": 77,
+            "seo": 92
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/es/tmj/condylar-resorption/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 37,
+            "a11y": 86,
+            "bp": 77,
+            "seo": 100
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/georgia/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 66,
+            "a11y": 88,
+            "bp": 100,
+            "seo": 100
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/es/georgia/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/cleft/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/cleft/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/tmj/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/tmj/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/syndromic/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/syndromic/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/developmental/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/desarrollo/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/congenital/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/congenital/",
-          "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 58,
+            "a11y": 88,
+            "bp": 100,
+            "seo": 100
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/pre-operative-instructions/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 74,
+            "a11y": 92,
+            "bp": 100,
+            "seo": 100
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/es/pre-operative-instructions/",
           "mobile": {
-            "perf": 100,
-            "a11y": 96,
-            "bp": 96,
-            "seo": 45
+            "perf": 72,
+            "a11y": 88,
+            "bp": 100,
+            "seo": 100
           },
           "desktop": {}
         },
         {
           "url": "https://jawsurgerynj.com/meet-the-staff/",
           "mobile": {
-            "perf": 77,
-            "a11y": 93,
+            "perf": 72,
+            "a11y": 92,
             "bp": 100,
             "seo": 100
           },
@@ -1663,1050 +1687,10 @@
         {
           "url": "https://jawsurgerynj.com/es/meet-the-staff/",
           "mobile": {
-            "perf": 79,
-            "a11y": 89,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/blog/",
-          "mobile": {
-            "perf": 91,
-            "a11y": 93,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/blog/",
-          "mobile": {
-            "perf": 84,
-            "a11y": 90,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/book/",
-          "mobile": {
-            "perf": 87,
-            "a11y": 93,
+            "perf": 77,
+            "a11y": 92,
             "bp": 96,
             "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/book/",
-          "mobile": {
-            "perf": 78,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/19273/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/19273/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/chin-and-jaw-implant/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/chin-and-jaw-implant/",
-          "mobile": {
-            "perf": 74,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/tmj-arthroplasty-disc-degeneration/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/tmj-arthroplasty-disc-degeneration/",
-          "mobile": {
-            "perf": 71,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/tmj-arthroscopy/",
-          "mobile": {
-            "perf": 72,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/tmj-arthroscopy/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/total-joint-with-maxilla-and-coronoidectomies/",
-          "mobile": {
-            "perf": 78,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/total-joint-with-maxilla-and-coronoidectomies/",
-          "mobile": {
-            "perf": 70,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/total-joint-replacement-bilateral-with-maxillary-advancement-2/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/total-joint-replacement-bilateral-with-maxillary-advancement-2/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/tmj-resorption-airway-disc-degeneration/",
-          "mobile": {
-            "perf": 77,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/tmj-resorption-airway-disc-degeneration/",
-          "mobile": {
-            "perf": 70,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/tmj-resorption-airway/",
-          "mobile": {
-            "perf": 75,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/tmj-resorption-airway/",
-          "mobile": {
-            "perf": 70,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/maxillary-impaction-segmental-with-extractions-anterior-open-bite/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/maxillary-impaction-segmental-with-extractions-anterior-open-bite/",
-          "mobile": {
-            "perf": 62,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/maxillary-3-piece-surgery-aob/",
-          "mobile": {
-            "perf": 74,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/maxillary-3-piece-surgery-aob/",
-          "mobile": {
-            "perf": 71,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/double-jaw-with-2-piece-maxilla-class-iii-with-max-transverse-constriction/",
-          "mobile": {
-            "perf": 76,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/double-jaw-with-2-piece-maxilla-class-iii-with-max-transverse-constriction/",
-          "mobile": {
-            "perf": 69,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/maxillary-advance-mandibular-setback-with-maxillary-extractions-class-iii-with-flared-max-teeth-2/",
-          "mobile": {
-            "perf": 76,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/maxillary-advance-mandibular-setback-with-maxillary-extractions-class-iii-with-flared-max-teeth-2/",
-          "mobile": {
-            "perf": 69,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/maxillary-advance-mandibular-setback-with-maxillary-extractions-class-iii-with-flared-max-teeth/",
-          "mobile": {
-            "perf": 72,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/maxillary-advance-mandibular-setback-with-maxillary-extractions-class-iii-with-flared-max-teeth/",
-          "mobile": {
-            "perf": 65,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/maxillary-mandibular-advancement-with-genioplasty-for-airway/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/maxillary-mandibular-advancement-with-genioplasty-for-airway/",
-          "mobile": {
-            "perf": 70,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/maxillary-mandibular-advancement-ccw-rotation-class-ii-with-short-posterior-vertical-2/",
-          "mobile": {
-            "perf": 72,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/maxillary-mandibular-advancement-ccw-rotation-class-ii-with-short-posterior-vertical-2/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/mandibular-setback-mand-proognathia-class-iii/",
-          "mobile": {
-            "perf": 77,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/mandibular-setback-mand-proognathia-class-iii/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/maxillary-setback-posterior-impaction-with-mandibular-advancement-class-ii-with-max-protrusion/",
-          "mobile": {
-            "perf": 75,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/maxillary-setback-posterior-impaction-with-mandibular-advancement-class-ii-with-max-protrusion/",
-          "mobile": {
-            "perf": 67,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/mandibular-advancement-with-extraction-flared-mand-teeth-class-ii/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/mandibular-advancement-with-extraction-flared-mand-teeth-class-ii/",
-          "mobile": {
-            "perf": 58,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/virtual-surgery/",
-          "mobile": {
-            "perf": 71,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/virtual-surgery/",
-          "mobile": {
-            "perf": 58,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/condylar-resorption/",
-          "mobile": {
-            "perf": 77,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/condylar-resorption/",
-          "mobile": {
-            "perf": 70,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/condylar-asymmetry/",
-          "mobile": {
-            "perf": 71,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/condylar-asymmetry/",
-          "mobile": {
-            "perf": 59,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/chin-implant/",
-          "mobile": {
-            "perf": 76,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/chin-implant/",
-          "mobile": {
-            "perf": 58,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/cheek-implants/",
-          "mobile": {
-            "perf": 75,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/cheek-implants/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/mandibular-advancement/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/mandibular-advancement/",
-          "mobile": {
-            "perf": 70,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/lefort-1-surgery/",
-          "mobile": {
-            "perf": 75,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/lefort-1-surgery/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/lower-jaw/",
-          "mobile": {
-            "perf": 72,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/lower-jaw/",
-          "mobile": {
-            "perf": 67,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/both-jaws/",
-          "mobile": {
-            "perf": 58,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/both-jaws/",
-          "mobile": {
-            "perf": 70,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/upper-jaw/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/upper-jaw/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/mandibular-advancement-deep-bite-tripod-class-ii/",
-          "mobile": {
-            "perf": 61,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/mandibular-advancement-deep-bite-tripod-class-ii/",
-          "mobile": {
-            "perf": 67,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/maxillary-mandibular-advancement-segmental-maxilla-class-ii-with-ant-open-bite-teledontics/",
-          "mobile": {
-            "perf": 77,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/maxillary-mandibular-advancement-segmental-maxilla-class-ii-with-ant-open-bite-teledontics/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/reduction-genioplasty-2/",
-          "mobile": {
-            "perf": 76,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/reduction-genioplasty-2/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/maxillary-mandibular-advancement-ccw-rotation-class-ii-with-short-posterior-vertical/",
-          "mobile": {
-            "perf": 76,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/maxillary-mandibular-advancement-ccw-rotation-class-ii-with-short-posterior-vertical/",
-          "mobile": {
-            "perf": 70,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/maxillary-advancement-for-airway/",
-          "mobile": {
-            "perf": 60,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/maxillary-advancement-for-airway/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/mandibular-advancement-with-genioplasty/",
-          "mobile": {
-            "perf": 71,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/mandibular-advancement-with-genioplasty/",
-          "mobile": {
-            "perf": 69,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/sarpe/",
-          "mobile": {
-            "perf": 72,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/sarpe/",
-          "mobile": {
-            "perf": 57,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/facial-asymmetry-surgery-double-jaw/",
-          "mobile": {
-            "perf": 59,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/facial-asymmetry-surgery-double-jaw/",
-          "mobile": {
-            "perf": 69,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/both-jaws-maxillary-mandibular-advancement-with-impaction-ccw-rotation-class-ii-with-aob/",
-          "mobile": {
-            "perf": 71,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/both-jaws-maxillary-mandibular-advancement-with-impaction-ccw-rotation-class-ii-with-aob/",
-          "mobile": {
-            "perf": 64,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/both-jaws-maxillary-mandibular-advancement-with-impaction-ccw-rotation-genioplasty-class-ii-with-aob/",
-          "mobile": {
-            "perf": 77,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/both-jaws-maxillary-mandibular-advancement-with-impaction-ccw-rotation-genioplasty-class-ii-with-aob/",
-          "mobile": {
-            "perf": 59,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/both-jaws-maxillary-mandibular-advancement-with-impaction/",
-          "mobile": {
-            "perf": 65,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/both-jaws-maxillary-mandibular-advancement-with-impaction/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/upper-jaw-maxillary-posterior-impaction-anterior-open-bite/",
-          "mobile": {
-            "perf": 76,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/upper-jaw-maxillary-posterior-impaction-anterior-open-bite/",
-          "mobile": {
-            "perf": 71,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/upper-jaw-maxillary-impaction-gummy-smile/",
-          "mobile": {
-            "perf": 76,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/upper-jaw-maxillary-impaction-gummy-smile/",
-          "mobile": {
-            "perf": 71,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/total-joint-replacement-one-side-with-maxillary-advancement/",
-          "mobile": {
-            "perf": 72,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/total-joint-replacement-one-side-with-maxillary-advancement/",
-          "mobile": {
-            "perf": 69,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/total-joint-replacement-bilateral-with-maxillary-advancement/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/total-joint-replacement-bilateral-with-maxillary-advancement/",
-          "mobile": {
-            "perf": 65,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/tmj-replacement/",
-          "mobile": {
-            "perf": 72,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/tmj-replacement/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/facial-asymmetry-surgery-mandible/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/facial-asymmetry-surgery-mandible/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/reduction-genioplasty/",
-          "mobile": {
-            "perf": 76,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/reduction-genioplasty/",
-          "mobile": {
-            "perf": 70,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/advancement-genioplasty/",
-          "mobile": {
-            "perf": 79,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/advancement-genioplasty/",
-          "mobile": {
-            "perf": 68,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/mandibular-setback/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/mandibular-setback/",
-          "mobile": {
-            "perf": 70,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/single-jaw-surgery/",
-          "mobile": {
-            "perf": 76,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/single-jaw-surgery/",
-          "mobile": {
-            "perf": 69,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/media/16051/",
-          "mobile": {
-            "perf": 73,
-            "a11y": 90,
-            "bp": 96,
-            "seo": 85
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://jawsurgerynj.com/es/media/16051/",
-          "mobile": {
-            "perf": 72,
-            "a11y": 87,
-            "bp": 96,
-            "seo": 85
           },
           "desktop": {}
         }
@@ -2739,22 +1723,26 @@
         {
           "date": "2026-11-01",
           "score": 89
+        },
+        {
+          "date": "2026-12-02",
+          "score": 89
         }
       ],
       "pagesData": [
         {
           "url": "https://laperioimplantcenter.com/",
           "mobile": {
-            "perf": 73,
+            "perf": 85,
             "a11y": 100,
             "bp": 92,
             "seo": 92,
             "perfSamples": [
-              67,
-              73,
-              73,
-              73,
-              81
+              71,
+              83,
+              85,
+              85,
+              85
             ]
           },
           "desktop": {}
@@ -2762,7 +1750,7 @@
         {
           "url": "https://laperioimplantcenter.com/privacy-policy/",
           "mobile": {
-            "perf": 97,
+            "perf": 96,
             "a11y": 96,
             "bp": 96,
             "seo": 92
@@ -2772,7 +1760,7 @@
         {
           "url": "https://laperioimplantcenter.com/terms-of-service/",
           "mobile": {
-            "perf": 99,
+            "perf": 98,
             "a11y": 100,
             "bp": 96,
             "seo": 92
@@ -2782,7 +1770,7 @@
         {
           "url": "https://laperioimplantcenter.com/local-service-areas/",
           "mobile": {
-            "perf": 71,
+            "perf": 89,
             "a11y": 100,
             "bp": 96,
             "seo": 92
@@ -2792,7 +1780,7 @@
         {
           "url": "https://laperioimplantcenter.com/about-dr-tina-jung/",
           "mobile": {
-            "perf": 98,
+            "perf": 93,
             "a11y": 98,
             "bp": 96,
             "seo": 100
@@ -2802,7 +1790,7 @@
         {
           "url": "https://laperioimplantcenter.com/contact/",
           "mobile": {
-            "perf": 79,
+            "perf": 78,
             "a11y": 100,
             "bp": 96,
             "seo": 100
@@ -2812,7 +1800,7 @@
         {
           "url": "https://laperioimplantcenter.com/local-service-areas/westwood/",
           "mobile": {
-            "perf": 79,
+            "perf": 71,
             "a11y": 100,
             "bp": 96,
             "seo": 92
@@ -2822,7 +1810,7 @@
         {
           "url": "https://laperioimplantcenter.com/local-service-areas/santa-monica/",
           "mobile": {
-            "perf": 71,
+            "perf": 90,
             "a11y": 100,
             "bp": 96,
             "seo": 92
@@ -2832,7 +1820,7 @@
         {
           "url": "https://laperioimplantcenter.com/local-service-areas/culver-city/",
           "mobile": {
-            "perf": 86,
+            "perf": 77,
             "a11y": 100,
             "bp": 96,
             "seo": 92
@@ -2842,7 +1830,7 @@
         {
           "url": "https://laperioimplantcenter.com/local-service-areas/west-la/",
           "mobile": {
-            "perf": 78,
+            "perf": 77,
             "a11y": 100,
             "bp": 96,
             "seo": 92
@@ -2852,7 +1840,7 @@
         {
           "url": "https://laperioimplantcenter.com/local-service-areas/brentwood/",
           "mobile": {
-            "perf": 97,
+            "perf": 92,
             "a11y": 100,
             "bp": 96,
             "seo": 92
@@ -2862,7 +1850,7 @@
         {
           "url": "https://laperioimplantcenter.com/before-afters/",
           "mobile": {
-            "perf": 82,
+            "perf": 80,
             "a11y": 96,
             "bp": 96,
             "seo": 100
@@ -2872,7 +1860,7 @@
         {
           "url": "https://laperioimplantcenter.com/sedation-comfort/",
           "mobile": {
-            "perf": 95,
+            "perf": 96,
             "a11y": 100,
             "bp": 96,
             "seo": 100
@@ -2892,7 +1880,7 @@
         {
           "url": "https://laperioimplantcenter.com/laser-gum-treatment/",
           "mobile": {
-            "perf": 88,
+            "perf": 87,
             "a11y": 96,
             "bp": 96,
             "seo": 100
@@ -2902,7 +1890,7 @@
         {
           "url": "https://laperioimplantcenter.com/cosmetic-periodontics/",
           "mobile": {
-            "perf": 93,
+            "perf": 92,
             "a11y": 100,
             "bp": 96,
             "seo": 100
@@ -2912,7 +1900,7 @@
         {
           "url": "https://laperioimplantcenter.com/dental-implants/",
           "mobile": {
-            "perf": 89,
+            "perf": 90,
             "a11y": 100,
             "bp": 96,
             "seo": 100
@@ -2922,7 +1910,7 @@
         {
           "url": "https://laperioimplantcenter.com/teeth-in-a-day/",
           "mobile": {
-            "perf": 89,
+            "perf": 93,
             "a11y": 100,
             "bp": 96,
             "seo": 100
@@ -2932,7 +1920,7 @@
         {
           "url": "https://laperioimplantcenter.com/treating-failed-dental-implants/",
           "mobile": {
-            "perf": 94,
+            "perf": 93,
             "a11y": 100,
             "bp": 96,
             "seo": 100
@@ -2952,7 +1940,7 @@
         {
           "url": "https://laperioimplantcenter.com/testimonials/",
           "mobile": {
-            "perf": 96,
+            "perf": 98,
             "a11y": 100,
             "bp": 96,
             "seo": 100
@@ -2982,7 +1970,7 @@
         {
           "url": "https://laperioimplantcenter.com/los-angeles-dental-collective/",
           "mobile": {
-            "perf": 98,
+            "perf": 99,
             "a11y": 96,
             "bp": 96,
             "seo": 92
@@ -2992,7 +1980,7 @@
         {
           "url": "https://laperioimplantcenter.com/online-referral-form/",
           "mobile": {
-            "perf": 81,
+            "perf": 84,
             "a11y": 100,
             "bp": 73,
             "seo": 92
@@ -3012,7 +2000,7 @@
         {
           "url": "https://laperioimplantcenter.com/about-la-periodontics-dental-implant-center/",
           "mobile": {
-            "perf": 79,
+            "perf": 78,
             "a11y": 96,
             "bp": 96,
             "seo": 100
@@ -3022,7 +2010,7 @@
         {
           "url": "https://laperioimplantcenter.com/why-choose-us/",
           "mobile": {
-            "perf": 95,
+            "perf": 98,
             "a11y": 100,
             "bp": 96,
             "seo": 100
@@ -3042,7 +2030,7 @@
         {
           "url": "https://laperioimplantcenter.com/post-operative-instructions/",
           "mobile": {
-            "perf": 96,
+            "perf": 95,
             "a11y": 100,
             "bp": 96,
             "seo": 100
@@ -3055,7 +2043,7 @@
       "name": "Aptos",
       "sample": "https://aptosperioimplants.com/",
       "pages": 31,
-      "avgMobile": 92,
+      "avgMobile": 91,
       "failCount": 0,
       "noDataCount": 31,
       "trend": [
@@ -3074,6 +2062,10 @@
         {
           "date": "2026-11-01",
           "score": 92
+        },
+        {
+          "date": "2026-12-02",
+          "score": 91
         }
       ],
       "pagesData": [
@@ -3085,7 +2077,7 @@
             "bp": 100,
             "seo": 92,
             "perfSamples": [
-              100,
+              99,
               100,
               100,
               100,
@@ -3095,9 +2087,19 @@
           "desktop": {}
         },
         {
-          "url": "https://aptosperioimplants.com/teeth-in-a-day/",
+          "url": "https://aptosperioimplants.com/online-referral-form/",
           "mobile": {
             "perf": 86,
+            "a11y": 88,
+            "bp": 77,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
+          "url": "https://aptosperioimplants.com/teeth-in-a-day/",
+          "mobile": {
+            "perf": 95,
             "a11y": 87,
             "bp": 100,
             "seo": 100
@@ -3107,7 +2109,7 @@
         {
           "url": "https://aptosperioimplants.com/cosmetic-periodontics/",
           "mobile": {
-            "perf": 97,
+            "perf": 88,
             "a11y": 80,
             "bp": 100,
             "seo": 100
@@ -3117,8 +2119,8 @@
         {
           "url": "https://aptosperioimplants.com/lanap-laser-surgery/",
           "mobile": {
-            "perf": 93,
-            "a11y": 87,
+            "perf": 89,
+            "a11y": 91,
             "bp": 100,
             "seo": 100
           },
@@ -3127,9 +2129,9 @@
         {
           "url": "https://aptosperioimplants.com/contact/",
           "mobile": {
-            "perf": 57,
-            "a11y": 90,
-            "bp": 77,
+            "perf": 95,
+            "a11y": 88,
+            "bp": 100,
             "seo": 100
           },
           "desktop": {}
@@ -3137,8 +2139,8 @@
         {
           "url": "https://aptosperioimplants.com/dental-implants/",
           "mobile": {
-            "perf": 94,
-            "a11y": 92,
+            "perf": 93,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -3147,7 +2149,7 @@
         {
           "url": "https://aptosperioimplants.com/fixing-failed-implants/",
           "mobile": {
-            "perf": 93,
+            "perf": 91,
             "a11y": 84,
             "bp": 100,
             "seo": 100
@@ -3157,7 +2159,7 @@
         {
           "url": "https://aptosperioimplants.com/sedation-comfort/",
           "mobile": {
-            "perf": 95,
+            "perf": 92,
             "a11y": 86,
             "bp": 100,
             "seo": 100
@@ -3167,8 +2169,8 @@
         {
           "url": "https://aptosperioimplants.com/gum-disease-treatment/",
           "mobile": {
-            "perf": 96,
-            "a11y": 86,
+            "perf": 87,
+            "a11y": 83,
             "bp": 100,
             "seo": 100
           },
@@ -3177,8 +2179,8 @@
         {
           "url": "https://aptosperioimplants.com/gum-grafting/",
           "mobile": {
-            "perf": 93,
-            "a11y": 84,
+            "perf": 89,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -3187,7 +2189,7 @@
         {
           "url": "https://aptosperioimplants.com/bone-grafting/",
           "mobile": {
-            "perf": 86,
+            "perf": 84,
             "a11y": 86,
             "bp": 100,
             "seo": 100
@@ -3197,7 +2199,7 @@
         {
           "url": "https://aptosperioimplants.com/about-our-center/",
           "mobile": {
-            "perf": 97,
+            "perf": 95,
             "a11y": 87,
             "bp": 100,
             "seo": 100
@@ -3207,7 +2209,7 @@
         {
           "url": "https://aptosperioimplants.com/why-choose-us/",
           "mobile": {
-            "perf": 89,
+            "perf": 82,
             "a11y": 87,
             "bp": 100,
             "seo": 100
@@ -3217,7 +2219,7 @@
         {
           "url": "https://aptosperioimplants.com/printable-referral-form/",
           "mobile": {
-            "perf": 92,
+            "perf": 90,
             "a11y": 87,
             "bp": 100,
             "seo": 100
@@ -3227,7 +2229,7 @@
         {
           "url": "https://aptosperioimplants.com/pre-operative-instructions/",
           "mobile": {
-            "perf": 92,
+            "perf": 95,
             "a11y": 87,
             "bp": 100,
             "seo": 100
@@ -3237,7 +2239,7 @@
         {
           "url": "https://aptosperioimplants.com/post-operative-instructions/",
           "mobile": {
-            "perf": 95,
+            "perf": 91,
             "a11y": 87,
             "bp": 100,
             "seo": 100
@@ -3245,20 +2247,10 @@
           "desktop": {}
         },
         {
-          "url": "https://aptosperioimplants.com/online-referral-form/",
-          "mobile": {
-            "perf": 98,
-            "a11y": 88,
-            "bp": 77,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
           "url": "https://aptosperioimplants.com/office-tour/",
           "mobile": {
-            "perf": 88,
-            "a11y": 87,
+            "perf": 85,
+            "a11y": 91,
             "bp": 100,
             "seo": 100
           },
@@ -3267,7 +2259,7 @@
         {
           "url": "https://aptosperioimplants.com/local-service-area/watsonville-ca/",
           "mobile": {
-            "perf": 90,
+            "perf": 95,
             "a11y": 84,
             "bp": 100,
             "seo": 100
@@ -3277,8 +2269,8 @@
         {
           "url": "https://aptosperioimplants.com/local-service-area/soquel-ca/",
           "mobile": {
-            "perf": 90,
-            "a11y": 84,
+            "perf": 86,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -3287,8 +2279,8 @@
         {
           "url": "https://aptosperioimplants.com/local-service-area/scotts-valley-ca/",
           "mobile": {
-            "perf": 83,
-            "a11y": 84,
+            "perf": 80,
+            "a11y": 88,
             "bp": 100,
             "seo": 100
           },
@@ -3307,7 +2299,7 @@
         {
           "url": "https://aptosperioimplants.com/local-service-area/capitola-ca/",
           "mobile": {
-            "perf": 93,
+            "perf": 95,
             "a11y": 84,
             "bp": 100,
             "seo": 100
@@ -3317,8 +2309,8 @@
         {
           "url": "https://aptosperioimplants.com/initial-consultation/",
           "mobile": {
-            "perf": 90,
-            "a11y": 88,
+            "perf": 88,
+            "a11y": 92,
             "bp": 100,
             "seo": 100
           },
@@ -3326,16 +2318,6 @@
         },
         {
           "url": "https://aptosperioimplants.com/hear-from-our-patients/",
-          "mobile": {
-            "perf": 94,
-            "a11y": 87,
-            "bp": 100,
-            "seo": 100
-          },
-          "desktop": {}
-        },
-        {
-          "url": "https://aptosperioimplants.com/finances-insurance/",
           "mobile": {
             "perf": 96,
             "a11y": 87,
@@ -3345,9 +2327,19 @@
           "desktop": {}
         },
         {
+          "url": "https://aptosperioimplants.com/finances-insurance/",
+          "mobile": {
+            "perf": 92,
+            "a11y": 87,
+            "bp": 100,
+            "seo": 100
+          },
+          "desktop": {}
+        },
+        {
           "url": "https://aptosperioimplants.com/cutting-edge-technology/",
           "mobile": {
-            "perf": 97,
+            "perf": 96,
             "a11y": 87,
             "bp": 100,
             "seo": 100
@@ -3357,7 +2349,7 @@
         {
           "url": "https://aptosperioimplants.com/before-and-after-images/",
           "mobile": {
-            "perf": 92,
+            "perf": 93,
             "a11y": 86,
             "bp": 100,
             "seo": 100
